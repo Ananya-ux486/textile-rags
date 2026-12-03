@@ -1,0 +1,4 @@
+# Textile Rags V3
+React 18, Vite, Bootstrap, React Router. Run npm install, node scripts/download-images.mjs, npm run dev. Build with npm run build and upload dist contents. Hash routing supports static hosting.
+Pages in src/pages, shared controls in src/components, entry src/main.jsx. RFQ remains accessible via quote button. 
+Assets: three product photographs cropped from supplied screenshot (IDs 3,4,5), previous warehouse and logo. Other product photos require downloading from original URLs using the script. Banner images reuse these photos; replace with distinct licensed photos before production. Flags use flagcdn and translation uses Google widget, both need internet. Tawk requires actual property/widget IDs in .env (see .env.example); otherwise clearly labeled WhatsApp support shown. Buyer login/signup not connected. No production build tested due to unavailable npm registry. 

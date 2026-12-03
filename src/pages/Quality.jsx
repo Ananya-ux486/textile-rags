@@ -1,0 +1,2 @@
+import React from "react";
+export default function Quality({quote}){return <section id="quality" className="section dark"><div className="container-xl"><div className="eyebrow">QUALITY FIRST</div><h2>Sorted with care. Ready for export.</h2><div className="row g-4">{['Sorting & grading','Flexible packaging','Export documentation'].map(x=><div className="col-md-4" key={x}><h3>✓ {x}</h3></div>)}</div><p>Contact our team to request applicable certification and compliance documents.</p><button className="lightbtn" onClick={quote}>Request documentation</button></div></section>;}

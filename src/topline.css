@@ -1,0 +1,12 @@
+.topline span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.topline-flag {
+  width: 18px;
+  height: 12px;
+  object-fit: cover;
+  border-radius: 1px;
+}

@@ -1,0 +1,32 @@
+.head > a {
+  display: flex;
+  flex: 0 0 240px;
+  align-items: center;
+}
+
+.head > a .logo {
+  width: 230px;
+  max-height: 78px;
+}
+
+@media (max-width: 900px) {
+  .head > a {
+    flex-basis: 190px;
+  }
+
+  .head > a .logo {
+    width: 180px;
+    max-height: 62px;
+  }
+}
+
+@media (max-width: 600px) {
+  .head > a {
+    flex-basis: 130px;
+  }
+
+  .head > a .logo {
+    width: 125px;
+    max-height: 43px;
+  }
+}

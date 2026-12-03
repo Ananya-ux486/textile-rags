@@ -1,0 +1,78 @@
+.carousel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.carousel-heading h2 {
+  margin-bottom: 0;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 4px;
+}
+
+.carousel-controls button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #dce6d4;
+  border-radius: 50%;
+  background: white;
+  color: var(--dark);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.carousel-controls button:hover {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.carousel-track {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding: 8px 4px 20px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.popular-slide {
+  flex: 0 0 calc((100% - 44px) / 3);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.popular-tile {
+  height: 100%;
+}
+
+@media (max-width: 900px) {
+  .popular-slide {
+    flex-basis: calc((100% - 22px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .carousel-heading {
+    align-items: center;
+  }
+
+  .popular-slide {
+    flex-basis: 86%;
+  }
+
+  .carousel-controls button {
+    width: 38px;
+    height: 38px;
+  }
+}
